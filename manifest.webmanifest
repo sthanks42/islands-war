@@ -4,7 +4,7 @@
  "description": "لعبة مسابقات بين فريقين. تطوير: سلطان القميشي",
  "lang": "ar",
  "dir": "rtl",
- "start_url": "./",
+ "start_url": "play.html",
  "scope": "./",
  "display": "standalone",
  "background_color": "#073f66",
@@ -20,5 +20,6 @@
    "sizes": "512x512",
    "type": "image/png"
   }
- ]
+ ],
+ "id": "./"
 }
